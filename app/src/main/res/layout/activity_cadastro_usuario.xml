@@ -7,6 +7,7 @@
     android:layout_height="match_parent"
     android:padding="10dp"
     android:fitsSystemWindows="true"
+    android:background="#FFC0CB"
     tools:context=".ui.usuario.CadastroUsuarioActivity">
 
     <TextView
